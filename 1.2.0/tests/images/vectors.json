@@ -1,0 +1,46 @@
+{
+  "rule": "SPEC.md section 4",
+  "files": [
+    {
+      "file": "baseline.jpg",
+      "image_soulmark": "sha256-Hr_Xwaxhn5ipDkLzoA6ICCvOaavRo4hqMrPETeNopnA",
+      "same_after_embedding_metadata": true,
+      "file_bytes_changed_by_embedding": true
+    },
+    {
+      "file": "progressive.jpg",
+      "image_soulmark": "sha256-7sKhVRIyw5Xw_9i3qlY3egfftXiulJVEdGJgRzXNwdk",
+      "same_after_embedding_metadata": true,
+      "file_bytes_changed_by_embedding": true
+    },
+    {
+      "file": "rgb.png",
+      "image_soulmark": "sha256-_cljExPIcBkBn8w8cS71KT7ybIKu6Ffqkf9vl4EtNM8",
+      "same_after_embedding_metadata": true,
+      "file_bytes_changed_by_embedding": true
+    },
+    {
+      "file": "palette.png",
+      "image_soulmark": "sha256-OEuUiu2uOuqEbbBmurBU-QdayXfGj7kOhMM54dzoKJQ",
+      "same_after_embedding_metadata": true,
+      "file_bytes_changed_by_embedding": true
+    }
+  ],
+  "checks": {
+    "a different picture gives a different value (JPEG)": true,
+    "a different picture gives a different value (PNG)": true,
+    "the same picture saved at another quality gives a different value": true,
+    "recolouring a palette changes the value though the pixel data is untouched": true,
+    "changing a PNG's gamma changes the value": true,
+    "changing a JPEG's Adobe colour transform changes the value": true,
+    "changing a JPEG's colour profile changes the value": true,
+    "a JPEG comment or an Exif block does not change the value": true,
+    "bytes slipped in after the first scan change the value": true,
+    "a PNG background colour change changes the value": true,
+    "turning a PNG into an animation changes the value": true,
+    "a PNG text chunk does not change the value": true,
+    "fill bytes slipped in between scans change the value": true,
+    "changing a JPEG's pixel aspect ratio changes the value": true,
+    "a content-credentials segment or an IPTC block does not change the value": true
+  }
+}

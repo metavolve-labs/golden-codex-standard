@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.2.0",
+  "tier": "full",
+  "_identifiers": {
+    "artifactId": "GCX-EX-01",
+    "issuer": "gcx://example/registry"
+  },
+  "binding": {
+    "image": "sha256-Ys9NkQWZs4Top35NC1AHyFLnKY7uWwmAdEHqq_2ssB0",
+    "media_type": "image/jpeg"
+  },
+  "title": "Portrait of a Lady",
+  "description": "Half-length portrait of a seated woman before a distant landscape.",
+  "creation_credits": {
+    "credits": [
+      {
+        "agent": {
+          "type": "person",
+          "name": "Leonardo da Vinci",
+          "historical": true,
+          "ids": [
+            "ulan:500010879"
+          ]
+        },
+        "role": "artist",
+        "subject": "original_work",
+        "evidence": "documented",
+        "source": {
+          "party": "Example Museum",
+          "url": "https://museum.example/collection/1234",
+          "retrieved_at": "2026-11-22T12:00:00Z",
+          "method": "api_field"
+        }
+      },
+      {
+        "agent": {
+          "type": "organization",
+          "name": "Example Museum"
+        },
+        "role": "digitiser",
+        "subject": "reproduction",
+        "evidence": "documented",
+        "source": {
+          "party": "Example Museum",
+          "url": "https://museum.example/collection/1234",
+          "retrieved_at": "2026-11-22T12:00:00Z",
+          "method": "api_field"
+        }
+      }
+    ],
+    "made": "not_determined"
+  },
+  "provenance_and_lineage": {
+    "creation_date": "c. 1503-1506",
+    "sources": [
+      {
+        "kind": "original_work",
+        "id": "accession:INV 779",
+        "source": {
+          "party": "Example Museum",
+          "url": "https://museum.example/collection/1234",
+          "retrieved_at": "2026-11-22T12:00:00Z",
+          "method": "api_field"
+        }
+      }
+    ],
+    "events": [
+      {
+        "type": "digitisation",
+        "at": "unknown",
+        "evidence_gap": "The museum's page does not say when or by whom the photograph was made."
+      }
+    ]
+  },
+  "technical_details": {
+    "medium_and_technique": "oil on poplar panel"
+  },
+  "rights": {
+    "work": [
+      {
+        "about": "original_work",
+        "status": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": {
+          "party": "Example Museum",
+          "url": "https://museum.example/collection/1234",
+          "retrieved_at": "2026-11-22T12:00:00Z",
+          "method": "api_field"
+        }
+      },
+      {
+        "about": "reproduction",
+        "status": "http://rightsstatements.org/vocab/CNE/1.0/",
+        "credit_line": "Example Museum",
+        "source": {
+          "party": "Example Museum",
+          "url": "https://museum.example/collection/1234",
+          "retrieved_at": "2026-11-22T12:00:00Z",
+          "method": "api_field"
+        }
+      }
+    ]
+  },
+  "archival": {
+    "institution": "Example Museum",
+    "inventory_number": "INV 779"
+  }
+}

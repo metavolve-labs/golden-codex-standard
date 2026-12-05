@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.2.0",
+  "tier": "full",
+  "_identifiers": {
+    "artifactId": "GCX-AA-00042",
+    "issuer": "gcx://example/registry"
+  },
+  "timestamp": {
+    "created": "2026-11-20T10:00:00Z"
+  },
+  "binding": {
+    "image": "sha256-Yyq3OjPtVIpLzdxGnonUcJYEDFBh1olhEnBxWjilmxM",
+    "renditions": [
+      "sha256-oWtojbwyiOCQIpnBPJRKXwX8MDjJYKhsz38zUCyQMJE"
+    ],
+    "media_type": "image/png",
+    "width": 4096,
+    "height": 4096
+  },
+  "title": "Vespers of the Golden Hour",
+  "description": "Evening light over still water, a low sun behind reeds.",
+  "artistic_statement": {
+    "intent": "I made this image to hold the instant when evening stops being scenery and becomes a threshold.",
+    "authorship": {
+      "by": {
+        "type": "person",
+        "ref": "party:7f3a9c21e0"
+      },
+      "mode": "creator_statement",
+      "certainty": "documented",
+      "sources": [
+        {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        }
+      ]
+    }
+  },
+  "contextual_graph": {
+    "keywords": [
+      "evening",
+      "water",
+      "gold"
+    ]
+  },
+  "creation_credits": {
+    "credits": [
+      {
+        "agent": {
+          "type": "person",
+          "ref": "party:7f3a9c21e0"
+        },
+        "role": "prompt author",
+        "subject": "original_work",
+        "evidence": "documented",
+        "source": {
+          "party": "Example Studio generation log",
+          "method": "measured_by_tool",
+          "citation": "log entry 2026-11-20T10:00:00Z"
+        }
+      },
+      {
+        "agent": {
+          "type": "ai_model",
+          "name": "Example Diffusion",
+          "version": "3.5"
+        },
+        "role": "generator",
+        "subject": "original_work"
+      }
+    ],
+    "made": "trainedAlgorithmicMedia",
+    "made_source": {
+      "party": "Example Studio generation log",
+      "method": "measured_by_tool",
+      "citation": "log entry 2026-11-20T10:00:00Z"
+    },
+    "ai": {
+      "by": "Example Studio",
+      "sys": "Example Diffusion 3.5",
+      "at": "2026-11-20T10:00:00Z"
+    },
+    "human_contribution": "Wrote the prompt and chose this image from forty."
+  },
+  "provenance_and_lineage": {
+    "events": [
+      {
+        "type": "ai_generation",
+        "at": "2026-11-20T10:00:00Z",
+        "evidence": {
+          "party": "Example Studio generation log",
+          "method": "measured_by_tool",
+          "citation": "log entry 2026-11-20T10:00:00Z"
+        }
+      }
+    ]
+  },
+  "rights": {
+    "work": [
+      {
+        "about": "original_work",
+        "status": "http://rightsstatements.org/vocab/InC/1.0/",
+        "notice": "Copyright 2026 the artist. All rights reserved.",
+        "source": {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        }
+      }
+    ],
+    "grants": [
+      {
+        "right": "ownership",
+        "in": "record",
+        "held_by": {
+          "type": "person",
+          "ref": "party:7f3a9c21e0"
+        },
+        "basis": {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        }
+      },
+      {
+        "right": "trade",
+        "in": "record",
+        "held_by": {
+          "type": "person",
+          "ref": "party:7f3a9c21e0"
+        },
+        "basis": {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        }
+      },
+      {
+        "right": "curation",
+        "in": "record",
+        "held_by": {
+          "type": "organization",
+          "name": "Example Museum"
+        },
+        "granted_by": {
+          "type": "person",
+          "ref": "party:7f3a9c21e0"
+        },
+        "basis": {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        },
+        "from": "2026-11-20",
+        "conditions": "Non-exclusive; credit the maker."
+      },
+      {
+        "right": "ai_training",
+        "in": "work",
+        "held_by": {
+          "type": "public"
+        },
+        "granted_by": {
+          "type": "person",
+          "ref": "party:7f3a9c21e0"
+        },
+        "basis": {
+          "party": "The creator, statement filed with the registration",
+          "method": "holder_statement",
+          "citation": "Registration form, 2026-11-20"
+        },
+        "fee": {
+          "amount": "0.001",
+          "currency": "USDC",
+          "per": "use",
+          "pay_to": "example-payment-address-not-real"
+        }
+      }
+    ]
+  },
+  "archival": {
+    "alt_text": "A low sun behind reeds, gold light on still water."
+  },
+  "soul_whisper": {
+    "text": "Gold does not fall across this water; it gathers, as though the day has remembered one last tenderness.",
+    "voice": "artist_persona",
+    "by": {
+      "type": "ai_persona",
+      "name": "Example Persona"
+    }
+  }
+}

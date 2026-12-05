@@ -1,0 +1,11 @@
+{
+  "gc": "1.2/pointer",
+  "record": "sha256-wulYlrJjrynJz1oaGG8UyUPU_qOS8bLwpsptRBq1hJc",
+  "title": "Vespers of the Golden Hour",
+  "made": "trainedAlgorithmicMedia",
+  "ai": {
+    "by": "Example Studio",
+    "sys": "Example Diffusion 3.5",
+    "at": "2026-11-20T10:00:00Z"
+  }
+}

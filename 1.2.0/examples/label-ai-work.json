@@ -1,0 +1,15 @@
+{
+  "gc": "1.2/label",
+  "record": "sha256-wulYlrJjrynJz1oaGG8UyUPU_qOS8bLwpsptRBq1hJc",
+  "title": "Vespers of the Golden Hour",
+  "made": "trainedAlgorithmicMedia",
+  "ai": {
+    "by": "Example Studio",
+    "sys": "Example Diffusion 3.5",
+    "at": "2026-11-20T10:00:00Z"
+  },
+  "status": "http://rightsstatements.org/vocab/InC/1.0/",
+  "description": "Evening light over still water, a low sun behind reeds.",
+  "alt_text": "A low sun behind reeds, gold light on still water.",
+  "image": "sha256-Yyq3OjPtVIpLzdxGnonUcJYEDFBh1olhEnBxWjilmxM"
+}

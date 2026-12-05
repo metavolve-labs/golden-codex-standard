@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.2.0",
+  "_identifiers": {
+    "artifactId": "GCX-AA-00042"
+  },
+  "title": "Vespers of the Golden Hour",
+  "binding": {
+    "image": "sha256-Yyq3OjPtVIpLzdxGnonUcJYEDFBh1olhEnBxWjilmxM"
+  },
+  "creation_credits": {
+    "credits": [
+      {
+        "agent": {
+          "type": "unknown"
+        },
+        "role": "creator"
+      }
+    ],
+    "made": "not_determined"
+  }
+}
